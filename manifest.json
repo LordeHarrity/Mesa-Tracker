@@ -1,0 +1,15 @@
+{
+  "name": "Combate",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Marcador de morte nos tokens e rastreador de iniciativa com rodadas.",
+  "icon": "/icon.svg",
+  "background_url": "/background.html",
+  "action": {
+    "title": "Combate",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "width": 320,
+    "height": 460
+  }
+}
